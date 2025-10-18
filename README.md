@@ -1,4 +1,4 @@
-# equal-access
+equal-access
 
 This Git repository hosts tools and supporting components of the [IBM Equal Access Toolkit](https://ibm.com/able/toolkit).
 The Toolkit provides the tools and guidance to create experiences that are delightful for people of all abilities.
