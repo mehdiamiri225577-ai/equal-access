@@ -26,8 +26,8 @@
   "license": "Apache-2.0",
   "dependencies": {
     "deep-diff": "1.0.2",
-    "js-yaml": "4.1.0",
-    "karma": "6.3.18",
+    "js-yaml": "4.1.1",
+    "karma": "6.4.4",
     "@ibm/telemetry-js": "^1.9.1"
   },
   "engines": {
